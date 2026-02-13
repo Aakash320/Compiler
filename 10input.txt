@@ -1,0 +1,6 @@
+int main() {
+   float x = 10.5;
+   char c = 'A';
+   string name = "Aakash";
+   if(x > 5) return 1;
+}
